@@ -1,0 +1,1 @@
+This is an outline of the course and the main ideas within it.
