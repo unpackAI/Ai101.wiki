@@ -6,8 +6,20 @@ The courses are improved in short, iterative cycles based on the cohorts that en
 
 Here's how you could go about the course.
 
-# Contribute
+## How to Contribute
 
-# Additional Resources
+### Course Content Improvment (Non-Technical)
+
+
+### Course Content Improvement (Technical)
+
+### Course Creation, Maintenance and creation 
+
+## Additional Resources
 
 These following areas will help you understand how to commit to github.
+
+## Local Installation Guide
+
+## UnpackAI Library 
+
