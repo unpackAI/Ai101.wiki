@@ -6,6 +6,9 @@ The courses are improved in short, iterative cycles based on the cohorts that en
 
 Here's how you could go about the course.
 
+
+## Outlines and Mentor Content
+
 ## How to Contribute
 
 ### Course Content Improvment (Non-Technical)
