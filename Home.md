@@ -11,7 +11,7 @@ Here's how you could go about the course.
 
 ## How to Contribute
 
-[[/images/branchStrategy.jpg|Branch Strategy]]
+[[images/branchStrategy.jpg|Branch Strategy]]
 
 ### Course Content Improvment (Non-Technical)
 
